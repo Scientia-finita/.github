@@ -24,4 +24,4 @@ Each repository uses a single primary stack, stays small enough to read in one s
 
 ---
 
-Created by **[Zuhal Karadavut](https://zuhalsicimkaradavut.com)** ([@zuhalsicim](https://github.com/zuhalsicim) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)).
+Created by **[Zuhal Karadavut](https://zuhalsicimkaradavut.com)** ([@zuhalsicim](https://github.com/zuhalsicim) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)) and **[Yücel Numan Karadavut](https://github.com/nubabanu)** ([@nubabanu](https://github.com/nubabanu)).
