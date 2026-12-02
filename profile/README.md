@@ -1,5 +1,7 @@
 # Scientia Finita
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733979.svg)](https://doi.org/10.5281/zenodo.24733979)
+
 **Physics, mathematics, and machine learning built without fake infinities.**
 
 Nature holds no actual infinity: a finite volume of space carries a finite number of bits, erasing a bit costs real heat ($k_B T \ln 2$), and every change spreads at finite speed from neighbour to neighbour. Yet standard equations assume infinite decimal places and infinite data, so when they meet real silicon, small signals round to zero, compressed neural networks quietly break physical laws, and small benchmarks mistake noise for progress.
