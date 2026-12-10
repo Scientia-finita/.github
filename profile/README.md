@@ -4,6 +4,8 @@
 
 **Physics, mathematics, and machine learning built without fake infinities.**
 
+Interactive WebGPU observatory and 8-page monograph: [scientia-finita.github.io](https://scientia-finita.github.io/)
+
 Nature holds no actual infinity: a finite volume of space carries a finite number of bits, erasing a bit costs real heat ($k_B T \ln 2$), and every change spreads at finite speed from neighbour to neighbour. Yet standard equations assume infinite decimal places and infinite data, so when they meet real silicon, small signals round to zero, compressed neural networks quietly break physical laws, and small benchmarks mistake noise for progress.
 
 **Scientia Finita** treats every law and model as a simple, finite program that anyone can touch in the browser and any compiler can verify from first principles.
@@ -24,4 +26,4 @@ Each repository uses a single primary stack, stays small enough to read in one s
 
 ---
 
-Created by **[Zuhal Karadavut](https://zuhalsicimkaradavut.com)** ([@zuhalsicim](https://github.com/zuhalsicim) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)) and **[Yücel Numan Karadavut](https://github.com/nubabanu)** ([@nubabanu](https://github.com/nubabanu)).
+Created by [Zuhal Karadavut](https://zuhalsicimkaradavut.com) ([@zuhalsicim](https://github.com/zuhalsicim) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)) and [Yücel Numan Karadavut](https://github.com/nubabanu) ([@nubabanu](https://github.com/nubabanu)).
